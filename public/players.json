@@ -1,0 +1,122 @@
+[
+  {
+    "playerName": "Mehidy Hasan Miraz",
+    "playerImage": "https://i.ibb.co.com/23XLjjbq/Mehidy-Hasan-Miraz.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "All‑rounder",
+    "rating": 4.6,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm offbreak",
+    "price": "$45,500"
+  },
+  {
+    "playerName": "Nasum Ahmed",
+    "playerImage": "https://i.ibb.co.com/KcfWtgxx/Nasum-Ahmed.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 4.0,
+    "battingStyle": "Left‑hand bat",
+    "bowlingStyle": "Slow left‑arm orthodox",
+    "price": "$45,500"
+  },
+  {
+    "playerName": "Angelo Mathews",
+    "playerImage": "https://i.ibb.co.com/0p5K7vCM/Angelo-Mathews.jpg",
+    "playerCountry": "Sri Lanka",
+    "playingRole": "All‑rounder",
+    "rating": 4.3,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm medium",
+    "price": "$35,000"
+  },
+  {
+    "playerName": "Litton Das",
+    "playerImage": "https://i.ibb.co.com/cp38Kcm/Litton-Das.webp",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Wicketkeeper‑Batter",
+    "rating": 4.5,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "None",
+    "price": "$6,364"
+  },
+  {
+    "playerName": "Towhid Hridoy",
+    "playerImage": "https://i.ibb.co.com/MxfBGnKr/Towhid-Hridoy.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Batter",
+    "rating": 4.4,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "None",
+    "price": "$8,364"
+  },
+  {
+    "playerName": "Alex Hales",
+    "playerImage": "https://i.ibb.co.com/FLBCjxWg/Alex-Hales.jpg",
+    "playerCountry": "England",
+    "playingRole": "Batsman",
+    "rating": 4.2,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm medium",
+    "price": "$35,000"
+  },
+  {
+    "playerName": "Taskin Ahmed",
+    "playerImage": "https://i.ibb.co.com/LXhcdTqs/Taskin-Ahmed.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Pace Bowler",
+    "rating": 4.3,
+    "battingStyle": "Left‑hand bat",
+    "bowlingStyle": "Right‑arm fast",
+    "price": "$45,500"
+  },
+  {
+    "playerName": "Shamim Hossain",
+    "playerImage": "https://i.ibb.co.com/7Jnx8brq/Shamim-Hossain.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "All‑rounder",
+    "rating": 4.0,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm offbreak",
+    "price": "$509"
+  },
+  {
+    "playerName": "Mahmudullah Riyad",
+    "playerImage": "https://i.ibb.co.com/BVfJ0NNr/Mahmudullah-Riyad.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Batsman",
+    "rating": 4.1,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm offbreak",
+    "price": "$318"
+  },
+  {
+    "playerName": "Mohammad Naim",
+    "playerImage": "https://i.ibb.co.com/mVddgHhT/Mohammad-Naim.jpg",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Batter",
+    "rating": 4.5,
+    "battingStyle": "Left‑hand bat",
+    "bowlingStyle": "None",
+    "price": "$10,000"
+  },
+  {
+    "playerName": "Sufiyan Muqeem",
+    "playerImage": "https://i.ibb.co.com/jv8nMbWh/Sufiyan-Muqeem.jpg",
+    "playerCountry": "Pakistan",
+    "playingRole": "All‑rounder",
+    "rating": 4.0,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "Right‑arm medium",
+    "price": "$20,000"
+  },
+  {
+    "playerName": "Kusal Mendis",
+    "playerImage": "https://i.ibb.co.com/PZL2T75G/Kusal-Mendis.jpg",
+    "playerCountry": "Sri Lanka",
+    "playingRole": "Wicketkeeper‑Batter",
+    "rating": 4.2,
+    "battingStyle": "Right‑hand bat",
+    "bowlingStyle": "None",
+    "price": "$20,000"
+  }
+]
